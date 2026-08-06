@@ -322,7 +322,7 @@
   .trust-strip{
     position:relative;
     display:grid;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:repeat(3,1fr);
     gap:1px;
     background:rgba(255,255,255,0.14);
     border-top:1px solid rgba(255,255,255,0.14);
@@ -346,9 +346,6 @@
     letter-spacing:0.02em;
   }
 
-  @media (min-width:640px){
-    .trust-strip{ grid-template-columns:repeat(4,1fr); }
-  }
 
   /* ================= SERVICES ================= */
   .service-grid{
@@ -705,10 +702,6 @@
     <div class="trust-cell">
       <span class="stat">2024</span>
       <span class="label">CARFAX Top-Rated</span>
-    </div>
-    <div class="trust-cell">
-      <span class="stat">16+</span>
-      <span class="label">Services Offered</span>
     </div>
     <div class="trust-cell">
       <span class="stat">100%</span>
